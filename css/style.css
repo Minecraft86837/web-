@@ -23,3 +23,17 @@ p {
     width: 80%;
     max-width: 800px;
 }
+/* 按钮基础样式 */
+button {
+    border: none;
+    border-radius: 10px;
+    width: 80px;
+    height: 30px;
+    margin: 20px;
+}
+
+/* 视频按钮样式 */
+.video-button {
+    color: red;
+    background-color: antiquewhite;
+}

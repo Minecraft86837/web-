@@ -1,0 +1,30 @@
+/* 通配符选择器 */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* ID选择器 */
+#content {
+    color: red;
+}
+
+/* 类选择器 */
+.video-button {
+    background-color: antiquewhite;
+}
+
+/* 标签选择器 */
+button {
+    border-radius: 10px;
+}
+/* 文字居中 */
+.text-center {
+    text-align: center;
+}
+
+/* 表格居中 */
+.poem-table {
+    margin: 0 auto;
+    text-align: center;
+}

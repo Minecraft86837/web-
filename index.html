@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>青年诗词网</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/indexstyle.css">
 </head>
 
 <body>
@@ -17,7 +18,7 @@
     <main>
 
         <div id="content" style="width:80%; float:left;">
-            <center>
+            <div class="text-center">
 
                 <div id="daily" style="height:70%; width:100%;">
 
@@ -30,7 +31,7 @@
 
                 </div>
 
-                <center>
+                <div class="text-center">
                     <nav aria-label="主导航">
                         <a href="tangshi.html" target="_blank">唐诗</a>
                         <a href="songci.html" target="_blank">宋词</a>
@@ -38,39 +39,44 @@
                         <a href="login.html" target="_blank">登录</a>
                         <a href="register.html" target="_blank">注册</a>
                     </nav>
-                </center>
+                </div>
 
-                <center>
+                <div class="text-center">
                     <form action="#" method="get">
                         <label for="site-search">诗词搜索：</label>
                         <input id="site-search" type="search" name="search" placeholder="请输入搜索内容">
                         <button type="submit">搜索</button>
                     </form>
-                </center>
+                </div>
 
-                <center>
-                    <h2>《将进酒》</h2>
-
-                    <h3>李白</h3>
-
-                    <p>
-                        君不见黄河之水天上来，奔流到海不复回。<br />
-                        君不见高堂明镜悲白发，朝如青丝暮成雪。<br />
-                        天生我材必有用，千金散尽还复来。
-                    </p>
-
-                    <h2>《满江红·怒发冲冠》</h2>
-
-                    <h3>岳飞</h3>
+                <div class="text-center">
+                    
+                    <h2>黄鹤楼</h2>
 
                     <p>
-                        怒发冲冠，凭栏处、潇潇雨歇。<br />
-                        抬望眼，仰天长啸，壮怀激烈。<br />
-                        三十功名尘与土，八千里路云和月。<br />
-                        莫等闲、白了少年头，空悲切。
+                        昔人已乘黄鹤去，此地空余黄鹤楼。<br />
+                        黄鹤一去不复返，白云千载空悠悠。<br />
+                        晴川历历汉阳树，芳草萋萋鹦鹉洲。<br />
+                        日暮乡关何处是？烟波江上使人愁。
                     </p>
-                </center>
-                <center>
+                </div>
+                <!-- 视频展示区域 -->
+                <div id="video" align="center">
+
+                    <h2>诗词欣赏</h2>
+
+                    <video src="videos\HuangHeLou.mp4" width="80%" height="500" controls>
+                    </video>
+
+                    <p>
+                        <button type="button" class="video-button">点赞</button>
+                        <button type="button" class="video-button">转发</button>
+                        <button type="button" class="video-button">收藏</button>
+                    </p>
+
+                </div>
+
+                <div class="text-center">
                     <table border="1" width="90%" align="center" style="text-align: center;">
 
                         <caption>
@@ -396,7 +402,7 @@
                         </tbody>
 
                     </table>
-                </center>
+                </div>
 
                 <!-- 评论区上方的分割线 -->
                 <hr width="90%">
@@ -439,7 +445,7 @@
 
                 </div>
 
-            </center>
+            </div>
 
         </div>
 
