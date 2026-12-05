@@ -1,30 +1,211 @@
-/* 通配符选择器 */
+/* 所有页面共用的基础样式 */
 * {
+    box-sizing: border-box;
+}
+
+body {
     margin: 0;
+    background: #f6f2e9;
+    color: #3f352b;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    line-height: 1.8;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: #765b3c;
+}
+
+p {
+    color: #51483f;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    padding: 16px;
+    text-align: center;
+}
+
+/* 首页横幅图片 */
+#banner {
     padding: 0;
+    background: #e9dfcc;
 }
 
-/* ID选择器 */
-#content {
-    color: red;
+#banner img {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
 }
 
-/* 类选择器 */
-.video-button {
-    background-color: antiquewhite;
+/* 文章、登录和注册页面居中 */
+main {
+    width: 90%;
+    max-width: 960px;
+    margin: 24px auto;
+    padding: 24px;
+    background: #fffdf9;
+    border-radius: 14px;
 }
 
-/* 标签选择器 */
-button {
+/* 改这里的 80% 和 760px，可以调整所有文章配图大小 */
+.article-image {
+    display: block;
+    width: 80%;
+    max-width: 760px;
+    height: auto;
+    margin: 0 auto;
     border-radius: 10px;
 }
-/* 文字居中 */
-.text-center {
+
+.article-figure {
+    margin: 24px auto;
+}
+
+figcaption {
+    margin-top: 8px;
+    color: #766b5d;
+}
+
+input,
+textarea {
+    max-width: 100%;
+}
+
+/* 首页正文和右侧分类栏 */
+.home-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    width: 100%;
+    max-width: 1240px;
+    padding: 0 20px;
+    background: transparent;
+}
+
+#content {
+    flex: 1;
+    padding: 28px;
+    background: #fffdf9;
+    border-radius: 14px;
+}
+
+#content > .text-center {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
     text-align: center;
 }
 
-/* 表格居中 */
-.poem-table {
-    margin: 0 auto;
+#daily {
+    padding: 18px;
+    background: #faf6ef;
+    border-radius: 10px;
+}
+
+/* 右侧分类栏 */
+#menu {
+    width: 240px;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 20px;
+    background: #f5f0e6;
+    border-radius: 10px;
+}
+
+#menu h2,
+#menu h3 {
+    color: #6b5135;
     text-align: center;
+}
+
+#menu ol {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+#menu ul {
+    padding-left: 20px;
+}
+
+#menu a {
+    color: #765b3c;
+    text-decoration: none;
+}
+
+#content nav a {
+    display: inline-block;
+    margin: 4px 8px;
+    padding: 7px 14px;
+    border-radius: 7px;
+    background: #eee5d7;
+    text-decoration: none;
+}
+
+/* 精选诗词推荐 */
+.recommend-section {
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.recommend-section h2 {
+    margin-bottom: 10px;
+}
+
+.recommend-item {
+    width: 85%;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    text-align: left;
+}
+
+.recommend-item h3 {
+    color: #8b5a2b;
+}
+
+.recommend-item p {
+    line-height: 1.8;
+}
+
+/* 窄屏时把右侧分类栏放到正文下面 */
+@media (max-width: 800px) {
+    .home-layout {
+        flex-direction: column;
+    }
+
+    #content,
+    #menu {
+        width: 100%;
+    }
+
+    .article-image {
+        width: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    main {
+        width: 94%;
+        padding: 16px;
+    }
+
+    .home-layout {
+        padding: 0 12px;
+    }
+
+    #content {
+        padding: 18px;
+    }
 }
