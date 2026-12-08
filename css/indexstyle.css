@@ -88,6 +88,7 @@ textarea {
     width: 100%;
     max-width: 1240px;
     padding: 0 20px;
+    margin: 24px auto;
     background: transparent;
 }
 
@@ -208,4 +209,33 @@ textarea {
     #content {
         padding: 18px;
     }
+}
+
+/* ===== CSS 选择器练习 ===== */
+
+/* 1. 后代选择器：设置首页导航栏中的链接 */
+nav a {
+    color: #765b3c;
+    text-decoration: none;
+}
+
+/* 2. 后代选择器：鼠标悬停时改变导航链接颜色 */
+nav a:hover {
+    color: #b77935;
+    background-color: #f5ead8;
+}
+
+/* 3. 兄弟选择器 +：选择标题后面紧挨着的段落 */
+#daily h2 + p {
+    color: #8b6b45;
+}
+
+/* 4. 兄弟选择器 ~：选择标题后面所有同级段落 */
+#daily h2 ~ p {
+    line-height: 2;
+}
+
+/* 5. 伪类选择器：鼠标按住导航链接时 */
+nav a:active {
+    color: #c0392b;
 }
