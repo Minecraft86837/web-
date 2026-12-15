@@ -22,22 +22,24 @@
 
         <h2>用户登录</h2>
 
-        <form action="#" method="post">
+        <form id="login-form" class="form-box" action="#" method="post">
 
-            <p>
+            <div class="form-row">
                 <label for="login-username">用户名：</label>
-                <input id="login-username" type="text" name="username" autocomplete="username" required>
-            </p>
+                <input id="login-username" type="text" name="username" autocomplete="username" placeholder="请输入用户名">
+            </div>
 
-            <p>
+            <div class="form-row">
                 <label for="login-password">密码：</label>
-                <input id="login-password" type="password" name="password" autocomplete="current-password" required>
-            </p>
+                <input id="login-password" type="password" name="password" autocomplete="current-password" placeholder="请输入密码">
+            </div>
 
-            <p>
+            <p id="login-message" class="form-message" aria-live="polite"></p>
+
+            <div class="form-actions">
                 <input type="submit" value="登录">
                 <input type="reset" value="重置">
-            </p>
+            </div>
 
         </form>
         <p>
@@ -53,6 +55,8 @@
         <p>遂宁工程职业学院</p>
             </center>
     </footer>
+
+    <script src="js/main.js"></script>
 
 </body>
 

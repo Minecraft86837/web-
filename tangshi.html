@@ -84,7 +84,7 @@
 
                 <p>欢迎分享你对古诗词的理解与感受！</p>
 
-                <form action="#" method="get">
+                <form id="comment-form" action="#" method="get">
 
                     <p>
                         <label for="comment-name">用户昵称：</label>
@@ -101,22 +101,15 @@
                         <button type="reset">重置</button>
                     </p>
 
+                    <p id="comment-message" class="form-message" aria-live="polite"></p>
+
                 </form>
 
                 <hr/>
 
                 <div style="text-align:left;">
                     <h3>最新评论</h3>
-
-                    <p>
-                        <strong>诗词爱好者：</strong>
-                        这些诗词很有意境！
-                    </p>
-
-                    <p>
-                        <strong>文学青年：</strong>
-                        读完之后很有感触。
-                    </p>
+                    <div id="comment-list" class="comment-list" aria-live="polite"></div>
                 </div>
 
             </div>
@@ -135,6 +128,8 @@
             </p>
                 </center>
     </footer>
+
+    <script src="js/main.js"></script>
 
     </body>
 </html>

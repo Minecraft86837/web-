@@ -31,16 +31,6 @@
 
             <hr>
 
-            <h2>《黄鹤楼》</h2>
-            <h3>崔颢</h3>
-
-            <p>
-                昔人已乘黄鹤去，此地空余黄鹤楼。<br/>
-                黄鹤一去不复返，白云千载空悠悠。<br/>
-                晴川历历汉阳树，芳草萋萋鹦鹉洲。<br/>
-                日暮乡关何处是？烟波江上使人愁。
-            </p>
-
             <h2>宋词欣赏</h2>
 
             <h3>一、《水调歌头·明月几时有》</h3>
@@ -91,7 +81,7 @@
                 <h2>诗词交流区</h2>
                 <p>欢迎分享你对古诗词的理解与感受！</p>
 
-                <form action="#" method="get">
+                <form id="comment-form" action="#" method="get">
 
                     <p>
                         <label for="comment-name">用户昵称：</label>
@@ -108,14 +98,15 @@
                         <button type="reset">重置</button>
                     </p>
 
+                    <p id="comment-message" class="form-message" aria-live="polite"></p>
+
                 </form>
 
                 <hr width="90%">
 
                 <div style="text-align:left;">
                     <h3>最新评论</h3>
-                    <p><strong>诗词爱好者：</strong>这些诗词很有意境！</p>
-                    <p><strong>文学青年：</strong>读完之后很有感触。</p>
+                    <div id="comment-list" class="comment-list" aria-live="polite"></div>
                 </div>
 
             </div>
@@ -133,6 +124,8 @@
             </p>
                 </center>
     </footer>
+
+    <script src="js/main.js"></script>
 
     </body>
 </html>
