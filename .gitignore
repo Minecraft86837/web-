@@ -1,0 +1,12 @@
+# 临时文件与测试产物（不要提交到仓库）
+*.tmp
+*.log
+.probe/
+.ct_*/
+_probe_*.html
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
